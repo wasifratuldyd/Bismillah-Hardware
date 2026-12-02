@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8EEF5"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="45%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="chromeDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="480" rx="160" ry="22" fill="#142B45" opacity="0.14"/>
+  <!-- Base escutcheon -->
+  <rect x="190" y="438" width="160" height="24" rx="12" fill="url(#chromeDark)" stroke="#334155" stroke-width="3"/>
+  <!-- Vertical body -->
+  <rect x="235" y="235" width="70" height="205" rx="14" fill="url(#chrome)" stroke="#334155" stroke-width="3"/>
+  <!-- Spout arm -->
+  <path d="M295 255 L400 255 C425 255 438 272 438 296 L438 330 L398 330 L398 298 C398 290 392 285 384 285 L295 285 Z" fill="url(#chrome)" stroke="#334155" stroke-width="3"/>
+  <!-- Aerator nozzle -->
+  <rect x="394" y="330" width="48" height="16" rx="4" fill="#142B45"/>
+  <!-- Water accent droplets -->
+  <path d="M418 368 C418 368 406 385 406 394 C406 401 411 406 418 406 C425 406 430 401 430 394 C430 385 418 368 418 368 Z" fill="#38BDF8" opacity="0.85"/>
+  <!-- Lever handle -->
+  <rect x="242" y="190" width="56" height="48" rx="10" fill="url(#chromeDark)" stroke="#334155" stroke-width="3"/>
+  <path d="M240 198 L165 178 C154 175 150 189 161 194 L250 218 Z" fill="url(#chrome)" stroke="#334155" stroke-width="3"/>
+  <!-- Hot/Cold indicator -->
+  <rect x="260" y="218" width="10" height="6" rx="2" fill="#EF4444"/>
+  <rect x="274" y="218" width="10" height="6" rx="2" fill="#3B82F6"/>
+</svg>

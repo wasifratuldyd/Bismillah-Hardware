@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="40%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+    <linearGradient id="wheel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="475" rx="175" ry="24" fill="#0F172A" opacity="0.14"/>
+  <!-- Left & Right Threaded Ports -->
+  <rect x="125" y="295" width="60" height="106" rx="8" fill="url(#brass)" stroke="#78350F" stroke-width="3"/>
+  <rect x="415" y="295" width="60" height="106" rx="8" fill="url(#brass)" stroke="#78350F" stroke-width="3"/>
+  <!-- Hex Flanges -->
+  <rect x="172" y="282" width="42" height="132" rx="6" fill="url(#brass)" stroke="#78350F" stroke-width="3"/>
+  <rect x="386" y="282" width="42" height="132" rx="6" fill="url(#brass)" stroke="#78350F" stroke-width="3"/>
+  <!-- Central Valve Chamber -->
+  <circle cx="300" cy="348" r="88" fill="url(#brass)" stroke="#78350F" stroke-width="4"/>
+  <circle cx="300" cy="348" r="56" fill="#B45309" opacity="0.35"/>
+  <!-- Bonnet & Stem -->
+  <rect x="262" y="200" width="76" height="80" rx="8" fill="url(#brass)" stroke="#78350F" stroke-width="3"/>
+  <rect x="284" y="150" width="32" height="56" rx="4" fill="#CBD5E1" stroke="#475569" stroke-width="3"/>
+  <!-- Red Cast Handwheel -->
+  <rect x="195" y="132" width="210" height="24" rx="12" fill="url(#wheel)" stroke="#7F1D1D" stroke-width="3"/>
+  <circle cx="300" cy="144" r="20" fill="#D97706" stroke="#78350F" stroke-width="3"/>
+</svg>

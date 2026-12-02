@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="485" rx="185" ry="22" fill="#0F2440" opacity="0.14"/>
+  <!-- Steel Primer Can -->
+  <rect x="135" y="190" width="210" height="250" rx="12" fill="#E2E8F0" stroke="#475569" stroke-width="3"/>
+  <ellipse cx="240" cy="190" rx="105" ry="20" fill="#94A3B8" stroke="#475569" stroke-width="3"/>
+  <rect x="138" y="250" width="204" height="120" fill="#0F2440"/>
+  <rect x="138" y="250" width="204" height="18" fill="#F97316"/>
+  <text x="240" y="315" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="bold">OXIDE PRIMER</text>
+  <text x="240" y="345" text-anchor="middle" fill="#F97316" font-family="Arial, sans-serif" font-size="14" font-weight="bold">ANTI-CORROSION 4L</text>
+  <!-- Flat Paint Brush -->
+  <rect x="385" y="135" width="90" height="90" rx="6" fill="#FDE68A" stroke="#78350F" stroke-width="3"/>
+  <rect x="380" y="222" width="100" height="32" rx="4" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
+  <path d="M405 254 L455 254 L446 420 C446 438 414 438 414 420 Z" fill="#F97316" stroke="#1E293B" stroke-width="3"/>
+  <circle cx="430" cy="405" r="7" fill="#FFFFFF"/>
+</svg>

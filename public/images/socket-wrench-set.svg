@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="45%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="caseGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="495" rx="205" ry="26" fill="#0F172A" opacity="0.14"/>
+  <!-- Open Molded Tool Case -->
+  <rect x="85" y="130" width="430" height="335" rx="22" fill="url(#caseGrad)" stroke="#334155" stroke-width="4"/>
+  <rect x="108" y="154" width="384" height="288" rx="14" fill="#0B1120" stroke="#475569" stroke-width="2"/>
+  <!-- Amber Latch Accents -->
+  <rect x="210" y="122" width="52" height="14" rx="4" fill="#D97706"/>
+  <rect x="338" y="122" width="52" height="14" rx="4" fill="#D97706"/>
+  <!-- Ratchet Wrench -->
+  <rect x="145" y="205" width="215" height="22" rx="11" fill="url(#steel)"/>
+  <circle cx="375" cy="216" r="28" fill="url(#steel)" stroke="#334155" stroke-width="3"/>
+  <circle cx="375" cy="216" r="11" fill="#1E293B"/>
+  <rect x="135" y="198" width="88" height="36" rx="10" fill="#D97706"/>
+  <rect x="148" y="205" width="60" height="22" rx="5" fill="#1E293B" opacity="0.35"/>
+  <!-- Chrome Sockets Row -->
+  <g fill="url(#steel)" stroke="#334155" stroke-width="2">
+    <rect x="140" y="275" width="28" height="44" rx="4"/>
+    <rect x="180" y="272" width="30" height="47" rx="4"/>
+    <rect x="222" y="268" width="32" height="51" rx="4"/>
+    <rect x="266" y="264" width="34" height="55" rx="4"/>
+    <rect x="312" y="260" width="36" height="59" rx="4"/>
+    <rect x="360" y="256" width="38" height="63" rx="4"/>
+    <rect x="410" y="252" width="40" height="67" rx="4"/>
+  </g>
+  <!-- Extension Bar & Spanners -->
+  <rect x="140" y="360" width="310" height="16" rx="6" fill="url(#steel)" stroke="#334155" stroke-width="2"/>
+  <rect x="140" y="394" width="250" height="14" rx="6" fill="url(#steel)" stroke="#334155" stroke-width="2"/>
+  <circle cx="145" cy="401" r="14" fill="url(#steel)" stroke="#334155" stroke-width="2"/>
+  <circle cx="390" cy="401" r="14" fill="url(#steel)" stroke="#334155" stroke-width="2"/>
+</svg>

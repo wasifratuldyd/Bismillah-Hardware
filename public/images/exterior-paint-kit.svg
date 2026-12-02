@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </radialGradient>
+    <linearGradient id="pail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="265" cy="485" rx="165" ry="22" fill="#0F172A" opacity="0.14"/>
+  <!-- 18L Industrial Paint Drum -->
+  <path d="M135 200 L395 200 L375 460 C375 474, 155 474, 155 460 Z" fill="url(#pail)" stroke="#94A3B8" stroke-width="3"/>
+  <ellipse cx="265" cy="198" rx="138" ry="22" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+  <rect x="148" y="265" width="234" height="110" fill="#1E293B" opacity="0.92"/>
+  <rect x="148" y="265" width="234" height="14" fill="#D97706"/>
+  <!-- Wire Bail Handle -->
+  <path d="M140 218 C140 315, 390 315, 390 218" stroke="#64748B" stroke-width="6" fill="none"/>
+  <!-- Pro Microfiber Roller -->
+  <rect x="355" y="135" width="130" height="52" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <path d="M355 161 L330 161 L330 295 L445 355" stroke="#475569" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="432" y="344" width="38" height="115" rx="10" transform="rotate(-24 432 344)" fill="#D97706" stroke="#78350F" stroke-width="3"/>
+</svg>
